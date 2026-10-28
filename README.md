@@ -1,5 +1,5 @@
 # 💫 About Me:
-Backend Engineer with 3+ years of experience building scalable microservices and secure financial workflows using Java (11+), Spring Boot, and cloud-native architectures. Skilled in designing access-control frameworks (RBAC, Maker-Checker, region-based controls), reducing system latency through optimized data pipelines, and deploying resilient services on Kubernetes. Strong ownership mindset with a track record of delivering high-availability, compliant backend systems in fast-paced fintech environments.
+Backend Engineer with 4+ years of experience building scalable microservices and secure financial workflows using Java (11+), Spring Boot, and cloud-native architectures. Skilled in designing access-control frameworks (RBAC, Maker-Checker, region-based controls), reducing system latency through optimized data pipelines, and deploying resilient services on Kubernetes. Strong ownership mindset with a track record of delivering high-availability, compliant backend systems in fast-paced fintech environments.
 
 
 ## 🌐 Socials:
