@@ -35,11 +35,11 @@ A RAG application for asking questions of any PDF, with a FastAPI backend and a 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=a-maniac&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=a-maniac&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=a-maniac&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Profile details](./profile-summary-card-output/github_dark/0-profile-details.svg)
+
+![Stats](./profile-summary-card-output/github_dark/3-stats.svg) ![Top languages](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=a-maniac&theme=dark)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=a-maniac&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Profile views](https://komarev.com/ghpvc/?username=a-maniac&color=blue&style=flat)
